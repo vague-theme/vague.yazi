@@ -127,10 +127,9 @@ separator_style = { fg = "#606079" }
 # : Help {{{
 
 [help]
-on      = { fg = "#b4d4cf" }
-run     = { fg = "#aeaed1" }
+chord   = { fg = "#b4d4cf" }
+action  = { fg = "#aeaed1" }
 hovered = { reversed = true, bold = true }
-footer  = { fg = "#252530", bg = "#cdcdcd" }
 
 # : }}}
 
